@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Это устаревшая версия на Python.** 
 > Проект больше не поддерживается и переведен в архив. 
-> 🦀 **Актуальная версия, переписанная на Rust, находится здесь: [Nutser Renamer](https://github.com/falstr/Nuster-Renamer)**
+> 🦀 **Актуальная версия, переписанная на Rust, находится здесь: [Nutser Renamer](https://github.com/falstr/Nutser-Renamer)**
 
 ---
 
