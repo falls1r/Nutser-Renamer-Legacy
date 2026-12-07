@@ -1,4 +1,4 @@
-# Nutser Renamer (Legacy) ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white) ![Deprecated](https://img.shields.io/badge/status-deprecated-red) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+# Nutser Renamer (Legacy) ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white) ![Deprecated](https://img.shields.io/badge/status-deprecated-red) ![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-red)
 
 > [!WARNING]
 > **Это устаревшая версия на Python.** 
@@ -13,6 +13,9 @@
 ## 🚀 Возможности (Архив)
 - Массовая замена содержимого в текстовых файлах.
 - Поддержка любых текстовых форматов (.txt, .md, .json, .csv, .log и др.).
+
+## ⚖️ Лицензия
+Исходный код доступен для личного некоммерческого использования. Коммерческое использование строго запрещено. Подробности в файле `LICENSE`.
 
 ## 📸 Скриншоты
 *<img width="1264" height="712" alt="image" src="https://github.com/user-attachments/assets/96b0dacb-467f-4db6-aaac-6f7799485429" />*
